@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,40:0d1b2a,100:00d4ff&height=150&section=header&animation=fadeIn" width="100%" alt="Animated blue header" />
   <h1>Devarajan Maheshwaran</h1>
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=00D4FF&center=true&vCenter=true&width=760&lines=Dependable+AI+Systems;Agentic+AI+%26+Evaluation;Privacy-Aware+Machine+Learning;Reinforcement+Learning+%26+Robotics" alt="Animated research interests" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=00D4FF&center=true&vCenter=true&width=760&lines=Dependable+AI+Systems;Agentic+AI+%26+Evaluation;Privacy-Aware+Machine+Learning;Reinforcement+Learning+%26+Robotics;Computer+Vision+%26+Object+Detection" alt="Animated research interests" />
   </p>
   <p>
     <b>B.E. Computer Science and Engineering (2024–2028)</b><br/>
@@ -19,11 +19,11 @@
 
 ## About
 
-I am interested in how intelligent systems learn, adapt, and make decisions when instructions, evidence, or environments are imperfect. My work so far spans **agentic AI, federated learning, reinforcement learning, and edge deployment**.
+I am interested in how intelligent systems learn, adapt, and make decisions when instructions, evidence, or environments are imperfect. My work so far spans **agentic AI, federated learning, reinforcement learning, computer vision, and edge deployment**.
 
 I enjoy building systems, but I am equally interested in understanding their behaviour: testing assumptions, looking for failure cases, comparing against simple baselines, and being clear about what an experiment does and does not show.
 
-**Areas of interest:** dependable AI · agent evaluation and improvement · privacy-aware machine learning · reinforcement learning and robotics · edge AI.
+**Areas of interest:** dependable AI · agent evaluation and improvement · privacy-aware machine learning · reinforcement learning and robotics · computer vision · edge AI.
 
 ---
 
@@ -62,35 +62,35 @@ These projects explore different ways of combining models, software components, 
 
 ---
 
-## How I work
-
-- **Evaluate, don't assume.** I use baselines, controlled comparisons, tests, and failure analysis rather than relying on a successful demo or a single metric.
-- **Keep claims proportional to evidence.** I distinguish implemented features from experiments, simulation results, and open questions.
-- **Make work inspectable.** I aim to document assumptions, preserve experiment outputs, and provide ways to reproduce important checks.
-
----
-
 ## Tools and technologies
+
+Tools used across projects, prototypes, and experiments. Experience varies by project and implementation.
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Gymnasium-008080?style=flat-square" alt="Gymnasium"/>
-  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime"/>
-  <img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-| Area | Tools |
+| Area | Tools and frameworks |
 |---|---|
-| **Machine learning** | PyTorch · Stable-Baselines3 · Gymnasium · OpenCV · MediaPipe |
-| **Federated learning and privacy** | Flower · FedProx · Opacus · TensorFlow Lite |
-| **Models and deployment** | ONNX Runtime · FastAPI · Android / Kotlin |
-| **Software engineering** | Python · C++ · TypeScript · Git · Linux |
+| **Machine learning and computer vision** | PyTorch · OpenCV · MediaPipe · EfficientPhys · Hugging Face models · ONNX Runtime · TensorFlow Lite |
+| **Reinforcement learning and simulation** | Stable-Baselines3 · PPO · Gymnasium · custom simulation environments |
+| **Federated learning and privacy** | Flower · FedProx · Opacus · differential privacy · low-rank adaptation and aggregation |
+| **LLMs and agent systems** | Gemini APIs · CrewAI · LangGraph-style workflows · tool use · agent evaluation |
+| **Backend and real-time systems** | FastAPI · Node.js · Express · Socket.IO · REST APIs · WebSockets |
+| **Web and mobile development** | React · Next.js · TypeScript · Tailwind CSS · Kotlin · Android |
+| **Blockchain and smart contracts** | Solidity · Hardhat · ethers.js · wagmi · RainbowKit · Stellar · BNB Greenfield |
+| **Development and deployment** | Python · C++ · Java · Docker · Git · Linux · ONNX model deployment |
 
 ---
 
@@ -99,13 +99,14 @@ These projects explore different ways of combining models, software components, 
 - **Agent evaluation:** testing grounding, instruction changes, reusable skills, and failure detection in LLM-based systems.
 - **Reinforcement learning:** understanding PPO, reward design, policy evaluation, and the effect of simulator assumptions.
 - **Privacy-aware learning:** studying federated optimization, update robustness, and the trade-offs between privacy, utility, and reliability.
+- **Computer vision:** exploring image-classification and object-detection models through a research direction in the Additive Manufacturing lab at Chennai Institute of Technology.
 - **Model deployment:** improving my understanding of efficient inference and running machine-learning models on resource-constrained devices.
 
 ---
 
 ## Let's collaborate
 
-I am interested in research and engineering opportunities involving dependable AI, agentic systems, privacy-aware learning, and reinforcement learning. I value projects where implementation is paired with careful evaluation.
+I am interested in research and engineering opportunities involving dependable AI, agentic systems, privacy-aware learning, computer vision, and reinforcement learning. I value projects where implementation is paired with careful evaluation.
 
 The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/devarajan-maheshwaran/) or [email](mailto:devarajanmaheswaran.cse2024@citchennai.net).
 

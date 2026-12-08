@@ -1,113 +1,98 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,40:0d1b2a,100:00d4ff&height=150&section=header&animation=fadeIn" width="100%" alt="Animated blue header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:1D4ED8,100:06B6D4&height=150&section=header&animation=fadeIn" width="100%" alt="Blue animated header" />
+  <h1>Devarajan Maheshwaran</h1>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1300&color=2563EB&center=true&vCenter=true&width=760&lines=Dependable+AI+Systems;Agent+Evaluation+%26+Self-Improvement;Privacy-Aware+Federated+Learning;Reinforcement+Learning+%26+Robotics" alt="Research interests animation" />
+  </p>
+  <p><b>Third-year B.E. Computer Science and Engineering</b><br/>Chennai Institute of Technology · 2024–2028</p>
+  <p>
+    <a href="mailto:devarajanmaheswaran.cse2024@citchennai.net"><img src="https://img.shields.io/badge/Email-Contact-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://www.linkedin.com/in/devarajan-maheshwaran/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="https://github.com/Devarajan-Maheshwaran"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  </p>
 </div>
 
-<h1 align="center">Devarajan Maheshwaran</h1>
+---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=00D4FF&center=true&vCenter=true&width=750&lines=Privacy-preserving+ML;Agentic+AI;Edge+%26+on-device+intelligence;Federated+Learning+%26+Differential+Privacy" alt="Animated research interests" />
-</p>
+## 🧭 About
 
-<p align="center">
-  <b>Privacy-preserving ML · Agentic AI · Edge &amp; on-device intelligence</b><br/>
-  B.E. Computer Science and Engineering (2024–2028) · Chennai Institute of Technology
-</p>
+I build and evaluate AI systems, with a growing focus on **dependable AI and self-improving agents**. I am interested in how systems behave when instructions change, evidence is incomplete, or an objective rewards the wrong behaviour.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/devarajan-maheshwaran/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:devarajanmaheswaran.cse2024@citchennai.net">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Devarajan-Maheshwaran">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/devarajan-maheshwaran/">
-    <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Research-2ea44f?style=for-the-badge" alt="Open to Internships and Research"/>
-  </a>
-</p>
+My projects so far span LLM agent evaluation, federated learning, and reinforcement-learning simulation. I try to make the experiments as important as the implementation: test assumptions, inspect failures, and report limitations alongside results.
+
+**Research interests:** dependable and agentic AI · LLM evaluation and verification · privacy-aware machine learning · reinforcement learning and robotics.
 
 ---
 
-## About
+## 🔬 Selected projects
 
-I build machine learning systems that have to be **trustworthy by design**: models that learn without centralising private data, agents that act within enforceable limits, and pipelines whose results can be checked rather than assumed.
+### [WebPulse](https://github.com/Devarajan-Maheshwaran/WebPulse) — LLM agent grounding and skill validation
 
-My research and development interests span the full lifecycle of AI systems — from model improvement and inference optimization to real-time deployment, edge AI and on-device intelligence. Through my projects, I have explored federated learning, differential privacy and gradient security, alongside computer vision, perception pipelines and agentic workflows. I am particularly interested in bridging the gap between capable models and efficient, reliable real-world systems through intelligent inference, practical deployment and continuous evaluation.
+**Main research project.** I studied whether evidence-aware context management and validated, reusable skills could reduce an LLM agent's context use without weakening its responses. The study was motivated in part by [*Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents*](https://arxiv.org/abs/2609.30725) and the related work [*SkillReducer*](https://arxiv.org/abs/2603.29919).
 
----
+- Compared developer-written and reusable skill configurations through controlled replay experiments.
+- The initial pilot did **not** show that the validated/compacted setup outperformed carefully written instructions.
+- In the first text-replay checkpoint, **11 of 72 responses** presented historical sensor values as current readings.
+- Fault injection exposed a rule-weakening bypass in the initial skill checks. I added a pinned trust-anchor check and tested the targeted mutation again.
 
-## Featured projects
+The project is an exploratory agent-evaluation study, not a clinical system or a claim of proven cost savings. See the [research brief](https://github.com/Devarajan-Maheshwaran/WebPulse/blob/main/docs/RESEARCH_BRIEF.md) for the question, experiment design, results, and limitations.
 
-| Project | What it demonstrates | Key techniques | Status |
-|---|---|---|---|
-| [**Pvt-FL-LoRA**](https://github.com/Devarajan-Maheshwaran/Pvt-FL-LoRA) | Attack-then-defend privacy evaluation: a gradient-inversion attack (iDLG) is reproduced, then mitigated with DP-SGD. 5 non-IID simulated clients, experiments tracked in W&B, final model exported to ONNX. | Flower · PEFT/LoRA · Opacus · W&B · ONNX | ✅ Working |
-| [**GalleryFL**](https://github.com/Devarajan-Maheshwaran/GalleryFL) | On-device federated learning across non-IID Android clients: photos never leave the device. A validation-driven commit guard prevents a bad round from regressing the global model. | FedProx · Gaussian DP (Opacus) · TFLite · Kotlin · Dirichlet partitioning | ✅ Working |
-| [**WebPulse**](https://github.com/Devarajan-Maheshwaran/WebPulse) | Contact-free stress estimation from a webcam: 3-region rPPG fusion, a WESAD-trained HRV/stress classifier, and live voice-valence fusion. No wearable needed. | EfficientPhys · ONNX Runtime · OpenCV · MediaPipe | ✅ Working |
+### [GalleryFL](https://github.com/Devarajan-Maheshwaran/GalleryFL) — on-device learning and independent FL experiments
 
-### Agentic and systems prototypes
+GalleryFL began as an Android photo-classification prototype: photos are processed locally, while model updates and metadata—not image files—are sent to a coordinator. It also includes my separate **BOFL** study on buffered, low-rank federated learning with non-IID clients, stale updates, and simulated update attacks.
 
-These are exploratory builds. They are public so the design is visible, but they are **not production-ready**, and the known issues are being worked through.
+- Across 20 paired simulation seeds, the BOFL filter rejected **62.6% of attack-labelled updates**, but also **54.5% of honest updates**; its mean macro-F1 was slightly below the naive baseline.
+- A separate 20-seed commit-guard experiment reduced the number of regressing seeds from **16/20 to 8/20**, but rejected **146 of 200 rounds**.
 
-| Project | Idea | Stack | Status |
-|---|---|---|---|
-| [**EngageX**](https://github.com/Devarajan-Maheshwaran/EngageX-Classroom-AI) *(team fork)* | Four-agent classroom pipeline (Monitor, Intervention, Quiz, Report) fed by audio and vision signals, with real-time per-student analytics. <br/><em>My contribution: [describe exactly what you built].</em> | CrewAI · Whisper · librosa · face-api.js · FastAPI · Socket.IO | Prototype, known bugs |
-| [**AutoCorp**](https://github.com/Devarajan-Maheshwaran/AutoCorp) | Agent swarm that runs micro-enterprises on-chain, with Solidity contracts enforcing spending limits and dissolution conditions so the AI operates inside hard bounds. | CrewAI · Solidity · ethers.js · FastAPI · Next.js | Prototype, known bugs |
-| [**Trust-gated AI Control for CPS**](https://github.com/Devarajan-Maheshwaran/Blockchain_Trustgated_AI_Control_for_Cyber_Physical_Systems) | An AI orchestrator monitors simulated edge hardware (Arduino Uno) for behavioural anomalies, and Ethereum/Hardhat contracts gate control actions on verified trust. | Python · Hardhat · Solidity | Proof of concept - Simulated |
+These experiments use cached COCO features, not private phone galleries. Keeping images local does not by itself provide an end-to-end privacy guarantee. The results and limitations are documented in the [project README](https://github.com/Devarajan-Maheshwaran/GalleryFL).
 
-<details>
-<summary><b>More projects</b></summary>
+### [F1TENTH PPO](https://github.com/Devarajan-Maheshwaran/racer_lidar_ppo_f1tenth) — reinforcement learning and simulator reliability
 
-<br/>
+A curiosity-driven robotics project: I built a custom F1TENTH-inspired 2D racing environment and trained PPO policies using 24 LiDAR rays. I then examined whether the reward and simulator were measuring the behaviour I intended.
 
-- [**Health-Data-Wallet**](https://github.com/Devarajan-Maheshwaran/Health-Data-Wallet): patient-controlled health records on Stellar with client-side AES-GCM encryption, on-chain per-record access control and AI-assisted querying. *(TypeScript, Stellar, Solidity, WebCrypto)*
-- [**RescueMeshAI**](https://github.com/Devarajan-Maheshwaran/RescueMeshAI): infrastructure-free peer-to-peer mesh communication for disaster scenarios. *(Java, Android, Briar)*
+- A deterministic reward probe exposed a reverse-progress loophole: ten forward/reverse pairs scored **+8** under the original reward and **−20** after switching to signed progress with a reverse penalty.
+- A later simulator audit found Frenet-coordinate and track-geometry problems. I added substep integration, validity checks, and explicit termination near singular states.
 
-</details>
+The saved PPO checkpoints were trained under the earlier simulator dynamics and have not been retrained under the corrected version. This is simulation work only; there is no physical-car or sim-to-real result.
 
 ---
 
-## How I work
+## 🧪 Other builds
 
-- **Evaluate, don't assume.** I reproduce the attack before claiming a defence, track runs, and add guards so a change can't silently make a model worse.
-- **Specify first, then build.** I write down the problem and success criteria before generating or writing code, and I review AI-generated code as critically as a colleague's.
-- **Honest status.** Every project above is labelled with where it really stands.
-- **Reproducibility.** Projects aim to ship with setup instructions, pinned dependencies and a way to re-run the experiments.
-
----
-
-## Tech stack
-
-| Area | Tools |
+| Project | What I explored |
 |---|---|
-| **Deep learning** | PyTorch · Hugging Face (PEFT/LoRA) · ONNX / ONNX Runtime · TFLite · OpenCV · MediaPipe |
-| **Federated learning and privacy** | Flower · Opacus (DP-SGD) · FedProx · gradient-inversion attacks (iDLG) · W&B |
-| **Agents and LLM apps** | CrewAI · Whisper · tool use and workflow orchestration · FastAPI · Socket.IO |
-| **Blockchain** | Solidity · Hardhat · ethers.js · Stellar |
-| **Engineering** | Python · TypeScript · Kotlin · Java · Docker · Git · Linux |
+| [ProxyTrapEnv](https://github.com/Devarajan-Maheshwaran/ProxyTrapEnv_PPO_vs_DQN_Reward_Hacking) | A small PPO/DQN testbed showing how optimizing a proxy reward can conflict with the intended task. |
+| [HYPERION-MDA](https://github.com/Devarajan-Maheshwaran/HYPERION-MDA-NASA-SPACE-APPS) | An offline crew-health workstation prototype built for the 2026 NASA Space Apps Challenge, focused on showing readings with their sources and confidence. It is not a medical device or a NASA-endorsed system. |
+| [Arduino Predictive Protection](https://github.com/Devarajan-Maheshwaran/Arduino_Overload_Prediction) | An Arduino-based overload-protection prototype tested with a Python hardware-in-the-loop plant simulator and a live telemetry dashboard. |
+| [Trust-gated CPS](https://github.com/Devarajan-Maheshwaran/Blockchain_Trustgated_AI_Control_for_Cyber_Physical_Systems) | A simulated cyber-physical system that checks whether device behaviour matches an AI-requested control action. |
+| [EngageX](https://github.com/Devarajan-Maheshwaran/EngageX-Classroom-AI) | A team-built classroom prototype combining text, audio, and vision signals with engagement alerts and quiz workflows. |
+| [Health Data Wallet](https://github.com/Devarajan-Maheshwaran/Health-Data-Wallet) | An early project exploring encrypted health-record storage and user-controlled access. |
 
 ---
 
-## Currently learning and building
+## 🛠️ Tools I use
 
-- **Deep learning:** building and training models from scratch in PyTorch, with a focus on vision and multimodal architectures, and on understanding why they work rather than only using pretrained ones
-- **Reinforcement learning:** policy-gradient and actor-critic methods (PPO), reward design, and learned locomotion policies trained in simulation, including the sim-to-real transfer problem
-- **Physical AI:** models that perceive, decide and act in the real world, including vision-language-action (VLA) ideas, with simulation (Gazebo / Isaac Sim) and ROS 2 as the testing ground
-- **Edge deployment:** compressing and exporting trained models (ONNX, TFLite, quantization) to run on low-power devices
-- **Agentic pipelines:** turning raw sensor data into structured, verifiable reports with LLM/VLM tool use
-- **Engineering rigour:** adding tests, CI and reproducible setups to my existing projects
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Gymnasium-008080?style=flat-square" alt="Gymnasium"/>
+  <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime"/>
+  <img src="https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+</p>
 
----
+## 🤝 Contact
 
-## Let's collaborate
+I am interested in **undergraduate research opportunities and internships in 2027**, particularly in dependable AI, agent evaluation, federated learning, and learning-based robotics.
 
-I'm looking for **internships and research collaborations** in privacy-preserving ML, agentic systems, edge AI and robotics. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/devarajan-maheshwaran/).
-
+- Email: [devarajanmaheswaran.cse2024@citchennai.net](mailto:devarajanmaheswaran.cse2024@citchennai.net)
+- LinkedIn: [devarajan-maheshwaran](https://www.linkedin.com/in/devarajan-maheshwaran/)
+- GitHub: [Devarajan-Maheshwaran](https://github.com/Devarajan-Maheshwaran)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:0d1b2a,100:00d4ff&height=100&section=footer&animation=fadeIn" width="100%" alt="Animated blue footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:1D4ED8,100:06B6D4&height=90&section=footer&animation=fadeIn" width="100%" alt="Blue animated footer" />
 </div>

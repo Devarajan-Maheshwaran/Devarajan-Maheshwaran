@@ -1,76 +1,76 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:1D4ED8,100:06B6D4&height=150&section=header&animation=fadeIn" width="100%" alt="Blue animated header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,40:0d1b2a,100:00d4ff&height=150&section=header&animation=fadeIn" width="100%" alt="Animated blue header" />
   <h1>Devarajan Maheshwaran</h1>
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1300&color=2563EB&center=true&vCenter=true&width=760&lines=Dependable+AI+Systems;Agent+Evaluation+%26+Self-Improvement;Privacy-Aware+Federated+Learning;Reinforcement+Learning+%26+Robotics" alt="Research interests animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=00D4FF&center=true&vCenter=true&width=760&lines=Dependable+AI+Systems;Agentic+AI+%26+Evaluation;Privacy-Aware+Machine+Learning;Reinforcement+Learning+%26+Robotics" alt="Animated research interests" />
   </p>
-  <p><b>Third-year B.E. Computer Science and Engineering</b><br/>Chennai Institute of Technology · 2024–2028</p>
   <p>
-    <a href="mailto:devarajanmaheswaran.cse2024@citchennai.net"><img src="https://img.shields.io/badge/Email-Contact-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://www.linkedin.com/in/devarajan-maheshwaran/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://github.com/Devarajan-Maheshwaran"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+    <b>B.E. Computer Science and Engineering (2024–2028)</b><br/>
+    Chennai Institute of Technology · Third year
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/devarajan-maheshwaran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:devarajanmaheswaran.cse2024@citchennai.net"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://github.com/Devarajan-Maheshwaran"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   </p>
 </div>
 
 ---
 
-## 🧭 About
+## About
 
-I build and evaluate AI systems, with a growing focus on **dependable AI and self-improving agents**. I am interested in how systems behave when instructions change, evidence is incomplete, or an objective rewards the wrong behaviour.
+I am interested in how intelligent systems learn, adapt, and make decisions when instructions, evidence, or environments are imperfect. My work so far spans **agentic AI, federated learning, reinforcement learning, and edge deployment**.
 
-My projects so far span LLM agent evaluation, federated learning, and reinforcement-learning simulation. I try to make the experiments as important as the implementation: test assumptions, inspect failures, and report limitations alongside results.
+I enjoy building systems, but I am equally interested in understanding their behaviour: testing assumptions, looking for failure cases, comparing against simple baselines, and being clear about what an experiment does and does not show.
 
-**Research interests:** dependable and agentic AI · LLM evaluation and verification · privacy-aware machine learning · reinforcement learning and robotics.
-
----
-
-## 🔬 Selected projects
-
-### [WebPulse](https://github.com/Devarajan-Maheshwaran/WebPulse) — LLM agent grounding and skill validation
-
-**Main research project.** I studied whether evidence-aware context management and validated, reusable skills could reduce an LLM agent's context use without weakening its responses. The study was motivated in part by [*Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents*](https://arxiv.org/abs/2609.30725) and the related work [*SkillReducer*](https://arxiv.org/abs/2603.29919).
-
-- Compared developer-written and reusable skill configurations through controlled replay experiments.
-- The initial pilot did **not** show that the validated/compacted setup outperformed carefully written instructions.
-- In the first text-replay checkpoint, **11 of 72 responses** presented historical sensor values as current readings.
-- Fault injection exposed a rule-weakening bypass in the initial skill checks. I added a pinned trust-anchor check and tested the targeted mutation again.
-
-The project is an exploratory agent-evaluation study, not a clinical system or a claim of proven cost savings. See the [research brief](https://github.com/Devarajan-Maheshwaran/WebPulse/blob/main/docs/RESEARCH_BRIEF.md) for the question, experiment design, results, and limitations.
-
-### [GalleryFL](https://github.com/Devarajan-Maheshwaran/GalleryFL) — on-device learning and independent FL experiments
-
-GalleryFL began as an Android photo-classification prototype: photos are processed locally, while model updates and metadata—not image files—are sent to a coordinator. It also includes my separate **BOFL** study on buffered, low-rank federated learning with non-IID clients, stale updates, and simulated update attacks.
-
-- Across 20 paired simulation seeds, the BOFL filter rejected **62.6% of attack-labelled updates**, but also **54.5% of honest updates**; its mean macro-F1 was slightly below the naive baseline.
-- A separate 20-seed commit-guard experiment reduced the number of regressing seeds from **16/20 to 8/20**, but rejected **146 of 200 rounds**.
-
-These experiments use cached COCO features, not private phone galleries. Keeping images local does not by itself provide an end-to-end privacy guarantee. The results and limitations are documented in the [project README](https://github.com/Devarajan-Maheshwaran/GalleryFL).
-
-### [F1TENTH PPO](https://github.com/Devarajan-Maheshwaran/racer_lidar_ppo_f1tenth) — reinforcement learning and simulator reliability
-
-A curiosity-driven robotics project: I built a custom F1TENTH-inspired 2D racing environment and trained PPO policies using 24 LiDAR rays. I then examined whether the reward and simulator were measuring the behaviour I intended.
-
-- A deterministic reward probe exposed a reverse-progress loophole: ten forward/reverse pairs scored **+8** under the original reward and **−20** after switching to signed progress with a reverse penalty.
-- A later simulator audit found Frenet-coordinate and track-geometry problems. I added substep integration, validity checks, and explicit termination near singular states.
-
-The saved PPO checkpoints were trained under the earlier simulator dynamics and have not been retrained under the corrected version. This is simulation work only; there is no physical-car or sim-to-real result.
+**Areas of interest:** dependable AI · agent evaluation and improvement · privacy-aware machine learning · reinforcement learning and robotics · edge AI.
 
 ---
 
-## 🧪 Other builds
+## Featured projects
 
-| Project | What I explored |
+| Project | Focus | What I explored |
+|---|---|---|
+| [**WebPulse**](https://github.com/Devarajan-Maheshwaran/WebPulse) | LLM agents, evidence grounding, reusable skills | A controlled study of whether evidence-aware context management and validated, compact skills can reduce context use without weakening responses. The pilot did not show an advantage over carefully written instructions. Fault-injection tests exposed a weakness in the initial skill checks, leading to a pinned-attestation check and further tests. |
+| [**GalleryFL**](https://github.com/Devarajan-Maheshwaran/GalleryFL) | On-device and federated learning | An Android image-classification prototype that keeps photo processing local. The project also led to my independent **BOFL** study of buffered low-rank federated learning with non-IID clients, stale updates, and simulated attacks. The experiments exposed a trade-off: the filter rejected many attack-labelled updates, but also many honest updates. |
+| [**F1TENTH PPO**](https://github.com/Devarajan-Maheshwaran/racer_lidar_ppo_f1tenth) | Reinforcement learning and robotics simulation | A custom F1TENTH-inspired racing simulator with PPO policies using LiDAR observations. I investigated a reward loophole and later audited the Frenet vehicle dynamics and track geometry. The simulator has since been corrected and tested; the existing PPO checkpoints have not been retrained under the corrected dynamics. |
+| [**ProxyTrapEnv**](https://github.com/Devarajan-Maheshwaran/ProxyTrapEnv_PPO_vs_DQN_Reward_Hacking) | Reward design and specification gaming | A small reinforcement-learning testbed comparing proxy rewards with the intended task objective, illustrating how an agent can maximize a measurable signal while missing the actual goal. |
+
+---
+
+## Agentic and systems prototypes
+
+These projects explore different ways of combining models, software components, and real-world constraints. They vary in scope and maturity; each repository describes its current status.
+
+| Project | Idea |
 |---|---|
-| [ProxyTrapEnv](https://github.com/Devarajan-Maheshwaran/ProxyTrapEnv_PPO_vs_DQN_Reward_Hacking) | A small PPO/DQN testbed showing how optimizing a proxy reward can conflict with the intended task. |
-| [HYPERION-MDA](https://github.com/Devarajan-Maheshwaran/HYPERION-MDA-NASA-SPACE-APPS) | An offline crew-health workstation prototype built for the 2026 NASA Space Apps Challenge, focused on showing readings with their sources and confidence. It is not a medical device or a NASA-endorsed system. |
-| [Arduino Predictive Protection](https://github.com/Devarajan-Maheshwaran/Arduino_Overload_Prediction) | An Arduino-based overload-protection prototype tested with a Python hardware-in-the-loop plant simulator and a live telemetry dashboard. |
-| [Trust-gated CPS](https://github.com/Devarajan-Maheshwaran/Blockchain_Trustgated_AI_Control_for_Cyber_Physical_Systems) | A simulated cyber-physical system that checks whether device behaviour matches an AI-requested control action. |
-| [EngageX](https://github.com/Devarajan-Maheshwaran/EngageX-Classroom-AI) | A team-built classroom prototype combining text, audio, and vision signals with engagement alerts and quiz workflows. |
-| [Health Data Wallet](https://github.com/Devarajan-Maheshwaran/Health-Data-Wallet) | An early project exploring encrypted health-record storage and user-controlled access. |
+| [**EngageX**](https://github.com/Devarajan-Maheshwaran/EngageX-Classroom-AI) | A team-built classroom prototype combining audio, text, and vision signals to surface engagement patterns, alerts, and quiz workflows. |
+| [**AutoCorp**](https://github.com/Devarajan-Maheshwaran/AutoCorp) | A multi-agent business workflow prototype with rule-bound execution and explicit constraints on agent actions. |
+| [**Trust-gated AI Control for CPS**](https://github.com/Devarajan-Maheshwaran/Blockchain_Trustgated_AI_Control_for_Cyber_Physical_Systems) | A simulated cyber-physical system that checks whether a device's behaviour matches the requested control action. |
+| [**HYPERION-MDA**](https://github.com/Devarajan-Maheshwaran/HYPERION-MDA-NASA-SPACE-APPS) | An offline crew-health workstation prototype developed for the 2026 NASA Space Apps Challenge, focused on presenting readings with their sources and confidence. It is not a medical device or a NASA-endorsed system. |
+| [**Arduino Predictive Protection**](https://github.com/Devarajan-Maheshwaran/Arduino_Overload_Prediction) | An Arduino-based overload-protection prototype tested with a Python hardware-in-the-loop plant simulator and a telemetry dashboard. |
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+- [**Health Data Wallet**](https://github.com/Devarajan-Maheshwaran/Health-Data-Wallet): an early project exploring encrypted health-record storage and user-controlled access.
+- [**RescueMeshAI**](https://github.com/Devarajan-Maheshwaran/RescueMeshAI): an Android-focused exploration of encrypted, offline emergency communication and delay-tolerant message relay.
+
+</details>
 
 ---
 
-## 🛠️ Tools I use
+## How I work
+
+- **Evaluate, don't assume.** I use baselines, controlled comparisons, tests, and failure analysis rather than relying on a successful demo or a single metric.
+- **Keep claims proportional to evidence.** I distinguish implemented features from experiments, simulation results, and open questions.
+- **Make work inspectable.** I aim to document assumptions, preserve experiment outputs, and provide ways to reproduce important checks.
+
+---
+
+## Tools and technologies
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
@@ -85,14 +85,30 @@ The saved PPO checkpoints were trained under the earlier simulator dynamics and 
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-## 🤝 Contact
+| Area | Tools |
+|---|---|
+| **Machine learning** | PyTorch · Stable-Baselines3 · Gymnasium · OpenCV · MediaPipe |
+| **Federated learning and privacy** | Flower · FedProx · Opacus · TensorFlow Lite |
+| **Models and deployment** | ONNX Runtime · FastAPI · Android / Kotlin |
+| **Software engineering** | Python · C++ · TypeScript · Git · Linux |
 
-I am interested in **undergraduate research opportunities and internships in 2027**, particularly in dependable AI, agent evaluation, federated learning, and learning-based robotics.
+---
 
-- Email: [devarajanmaheswaran.cse2024@citchennai.net](mailto:devarajanmaheswaran.cse2024@citchennai.net)
-- LinkedIn: [devarajan-maheshwaran](https://www.linkedin.com/in/devarajan-maheshwaran/)
-- GitHub: [Devarajan-Maheshwaran](https://github.com/Devarajan-Maheshwaran)
+## Currently learning and building
+
+- **Agent evaluation:** testing grounding, instruction changes, reusable skills, and failure detection in LLM-based systems.
+- **Reinforcement learning:** understanding PPO, reward design, policy evaluation, and the effect of simulator assumptions.
+- **Privacy-aware learning:** studying federated optimization, update robustness, and the trade-offs between privacy, utility, and reliability.
+- **Model deployment:** improving my understanding of efficient inference and running machine-learning models on resource-constrained devices.
+
+---
+
+## Let's collaborate
+
+I am interested in research and engineering opportunities involving dependable AI, agentic systems, privacy-aware learning, and reinforcement learning. I value projects where implementation is paired with careful evaluation.
+
+The best way to reach me is through [LinkedIn](https://www.linkedin.com/in/devarajan-maheshwaran/) or [email](mailto:devarajanmaheswaran.cse2024@citchennai.net).
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:1D4ED8,100:06B6D4&height=90&section=footer&animation=fadeIn" width="100%" alt="Blue animated footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:0d1b2a,100:00d4ff&height=100&section=footer&animation=fadeIn" width="100%" alt="Animated blue footer" />
 </div>
